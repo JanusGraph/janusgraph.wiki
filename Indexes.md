@@ -1,1 +1,1 @@
-![States and transitions](https://drive.google.com/file/d/0BwDrpILtaIMnQ2QweDY3aFN6Wkk/view)
+![States and transitions](https://robertdale.github.io/janusgraph/indexes.png)
