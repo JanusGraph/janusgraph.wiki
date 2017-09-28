@@ -1,3 +1,4 @@
+* [The Gremlin Compendium, minimum survival kit for any Gremlin user](http://www.doanduyhai.com/blog/?p=13460)
 # DataStax Blog
 * [Gremlin's Time Machine](https://www.datastax.com/dev/blog/gremlins-time-machine)
 * [The Von Gremlin Architecture](https://www.datastax.com/dev/blog/the-von-gremlin-architecture)
