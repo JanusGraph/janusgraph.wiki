@@ -1,1 +1,0 @@
-![States and transitions](https://robertdale.github.io/janusgraph/indexes.png)
