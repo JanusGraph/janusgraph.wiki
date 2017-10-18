@@ -1,5 +1,5 @@
 # Lifecycle
-![States and transitions](https://robertdale.github.io/janusgraph/indexes.png)
+![States and transitions](https://robertdale.github.io/janusgraph/indexes_v2.png)
 
 ## States (SchemaStatus)
 * **INSTALLED** The index is installed in the system but not yet registered with all instances in the cluster
