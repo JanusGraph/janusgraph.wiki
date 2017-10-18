@@ -1,6 +1,7 @@
 * [Apache TinkerPop](http://tinkerpop.apache.org/) (Official home of Gremlin)
   * [OLTP Vs. OLAP](https://groups.google.com/d/msg/gremlin-users/di5r8-XsgTw/smJkOfIyAwAJ)
   * [Understanding Scopes](https://groups.google.com/d/msg/gremlin-users/YinzjlEv4-g/5NwynAtnBgAJ)
+  * [Gremlin 101.3 On Your FM Dial](https://www.slideshare.net/slidarko/gremlin-1013-on-your-fm-dial)
 * [The Gremlin Compendium, minimum survival kit for any Gremlin user](http://www.doanduyhai.com/blog/?p=13460)
 * [GRAPH DATABASES, GREMLIN and TINKERPOP : A TUTORIAL](http://kelvinlawrence.net/book/Gremlin-Graph-Guide.html)
 # DataStax Blog
