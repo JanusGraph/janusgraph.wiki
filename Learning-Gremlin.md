@@ -2,6 +2,7 @@
   * [OLTP Vs. OLAP](https://groups.google.com/d/msg/gremlin-users/di5r8-XsgTw/smJkOfIyAwAJ)
   * [Understanding Scopes](https://groups.google.com/d/msg/gremlin-users/YinzjlEv4-g/5NwynAtnBgAJ)
 * [The Gremlin Compendium, minimum survival kit for any Gremlin user](http://www.doanduyhai.com/blog/?p=13460)
+* [GRAPH DATABASES, GREMLIN and TINKERPOP : A TUTORIAL](http://kelvinlawrence.net/book/Gremlin-Graph-Guide.html)
 # DataStax Blog
 * [Gremlin's Time Machine](https://www.datastax.com/dev/blog/gremlins-time-machine)
 * [The Von Gremlin Architecture](https://www.datastax.com/dev/blog/the-von-gremlin-architecture)
