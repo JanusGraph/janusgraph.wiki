@@ -8,6 +8,7 @@
 * [Gremlin's Time Machine](https://www.datastax.com/dev/blog/gremlins-time-machine)
 * [The Von Gremlin Architecture](https://www.datastax.com/dev/blog/the-von-gremlin-architecture)
 * [Gremlin DSLs in Java with DSE Graph](https://www.datastax.com/dev/blog/gremlin-dsls-in-java-with-dse-graph)
+* [Gremlin DSLs in Python with DSE Graph](https://academy.datastax.com/content/gremlin-dsls-python-dse-graph)
 * [Reducing Computational Complexity with Correlate Traversals](https://www.datastax.com/2017/04/reducing-computational-complexity-with-correlate-traversals)
 * [Property Graph Algorithms](https://www.datastax.com/dev/blog/property-graph-algorithms)
 * [Graphoendodonticology](https://www.datastax.com/2017/03/graphoendodonticology)
