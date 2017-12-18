@@ -1,3 +1,4 @@
-* [Linkurious](https://linkurio.us/)
 * [Graphexp](https://github.com/bricaud/graphexp)
-* [Keylines](https://cambridge-intelligence.com/category/janusgraph/)
+* [Keylines](https://cambridge-intelligence.com/keylines/)
+* [Linkurious](https://linkurio.us/)
+
